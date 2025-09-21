@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "TuneSphere",
+    "subtitle": "Built with Zara",
+    "description": "TuneSphere is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://a24351e6115e4110a0ed8e82c789af8b-1aix.vercel.app",
+    "splashImageUrl": "https://a24351e6115e4110a0ed8e82c789af8b-1aix.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://a24351e6115e4110a0ed8e82c789af8b-1aix.vercel.app/image.png",
+    "tagline": "TuneSphere",
+    "screenshotUrls": [
+      "https://a24351e6115e4110a0ed8e82c789af8b-1aix.vercel.app/screenshot.png",
+      "https://a24351e6115e4110a0ed8e82c789af8b-1aix.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://a24351e6115e4110a0ed8e82c789af8b-1aix.vercel.app/api/webhook"
+  }
+}
