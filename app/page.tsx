@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { useMiniKit } from '@coinbase/minikit';
+// import { useMiniKit } from '@coinbase/onchainkit';
 import { AppShell } from '@/components/layout/AppShell';
 import { PersonalizedFeed } from '@/components/features/PersonalizedFeed';
 import { MusicPlayer } from '@/components/music/MusicPlayer';
@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 
 export default function HomePage() {
-  const { context } = useMiniKit();
+  // const { context } = useMiniKit();
   const [playerState, setPlayerState] = useState<MusicPlayerState>({
     currentSong: null,
     isPlaying: false,
@@ -35,7 +35,7 @@ export default function HomePage() {
   const [followedArtists, setFollowedArtists] = useState<string[]>(mockUser.followedArtists);
 
   // Get user context from MiniKit
-  const user = context?.user;
+  // const user = context?.user;
 
   const handleSongPlay = (song: Song) => {
     setPlayerState(prev => ({
@@ -214,14 +214,14 @@ export default function HomePage() {
         />
 
         {/* User Context Debug (for development) */}
-        {user && (
+        {/* {user && (
           <Card className="p-4 bg-gray-50">
             <h3 className="font-semibold mb-2">MiniKit Context</h3>
             <pre className="text-xs text-gray-600 overflow-auto">
               {JSON.stringify({ user: user.displayName || 'Anonymous' }, null, 2)}
             </pre>
           </Card>
-        )}
+        )} */}
       </div>
 
       {/* Music Player */}
